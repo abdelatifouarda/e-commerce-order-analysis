@@ -66,7 +66,6 @@ Key areas include:
 - Payment-method breakdown.
 - Product-category performance.
 
-![Executive Overview Dashboard](images/executive_overview.png)
 
 ### 2. Order Operations
 
@@ -78,8 +77,6 @@ Key areas include:
 - Order status monitoring.
 - Product and category distribution.
 - Operational records requiring further review.
-
-![Order Operations Dashboard](images/order_operations.png)
 
 ## Key Performance Indicators
 
@@ -165,45 +162,10 @@ The findings should be interpreted within the scope of the available dataset.
 - Date coverage is uneven, limiting reliable long-term and seasonal comparisons.
 - Product-category analysis uses a product-level mapping to address inconsistencies in the original category labels.
 
-The analysis therefore focuses on patterns that can reasonably be supported by the available information.
-
-## Project Structure
-
-```text
-e-commerce-order-analysis/
-│
-├── Dashboard/
-│   └── E-Commerce-Order-Analysis.pbix
-│
-├── Dataset/
-│   └── dataset.csv
-│
-├── images/
-│   ├── executive_overview.png
-│   └── order_operations.png
-│
-├── Report/
-│   └── E-Commerce_Order_Analysis_Business_Insights_Report.pdf
-│
-└── README.md
-```
-
-*The dataset file is included only where redistribution is permitted. If it is not included, refer to the original data source.*
-
-## How to Explore the Project
-
-1. Browse the dashboard screenshots in the `images` folder.
-2. Open the PDF report in the `Report` folder to review the business insights and recommendations.
-3. Open the `.pbix` file in Microsoft Power BI Desktop to explore the report and its underlying model.
-4. If the dataset is included, review the `Dataset` folder for the source data.
-
-**Requirements:** Microsoft Power BI Desktop is required to open and interact with the PBIX report.
 
 ## Project Report
 
 The accompanying business report provides a more detailed explanation of the findings and recommendations.
-
-[View the Business Insights & Recommendations Report](Report/E-Commerce_Order_Analysis_Business_Insights_Report.pdf)
 
 ## Author
 
